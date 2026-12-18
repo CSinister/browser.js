@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: browser-js
+    runtime: docker
+    plan: starter
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    autoDeploy: true
