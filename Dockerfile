@@ -10,7 +10,7 @@ RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --pr
 ENV PATH="/root/.cargo/bin:${PATH}"
 RUN rustup toolchain install nightly --profile minimal --component rust-src --target wasm32-unknown-unknown \
     && cargo install wasm-bindgen-cli --version 0.2.105 --locked \
-    && cargo install --git https://github.com/r58playz/wasm-snip --locked
+    && cargo install --git https://github.com/r58playz/wasm-snip
 
 WORKDIR /app
 COPY . .
