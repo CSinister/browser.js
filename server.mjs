@@ -113,7 +113,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.on("upgrade", (req, socket, head) => {
-  if (!hasSession(req)) { socket.write("HTTP/1.1 401 Unauthorized\\r\\nConnection: close\\r\\n\\r\\n"); socket.destroy(); return; }
+  if (!hasSession(req)) { socket.write("HTTP/1.1 401 Unauthorized\r\nConnection: close\r\n\r\n"); socket.destroy(); return; }
   let requestOrigin;
   try { requestOrigin = new URL(req.headers.origin || "").host; } catch { socket.destroy(); return; }
   if (!req.headers.host || requestOrigin !== req.headers.host) { socket.destroy(); return; }
