@@ -47,7 +47,10 @@ if (import.meta.env.VITE_PUTER_BRANDING) {
 		);
 	}
 } else {
-	setWispUrl(import.meta.env.VITE_WISP_URL);
+	setWispUrl(
+		import.meta.env.VITE_WISP_URL ||
+			`${location.protocol === "https:" ? "wss:" : "ws:"}//${location.host}/wisp/`
+	);
 }
 
 const loc = new URL(location.href);
