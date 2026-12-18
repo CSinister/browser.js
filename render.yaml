@@ -7,4 +7,7 @@ services:
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /healthz
+    envVars:
+      - key: PROXY_PASSWORD
+        sync: false
     autoDeploy: true
