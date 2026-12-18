@@ -14,7 +14,7 @@ This fork is configured as a single Docker-based Render Web Service. The build c
 - Region: Ohio
 - Instance: Starter or higher (the Rust/WebAssembly build is resource-intensive; the free instance may not have enough memory or build time)
 
-No environment variables are required. Do not set `VITE_WISP_URL` or `VITE_ISOLATION_ORIGIN` in the Render dashboard; they are set during the Docker build.
+Set `PROXY_PASSWORD` to a unique password of at least 16 characters in Render and keep it private. The app and WebSocket relay both require the authenticated session. Do not set `VITE_WISP_URL` or `VITE_ISOLATION_ORIGIN` in the Render dashboard; those are set during the Docker build.
 
 ## Important security note
 
