@@ -77,9 +77,6 @@ importers:
       ts-checker-rspack-plugin:
         specifier: ^1.1.6
         version: 1.1.6(@rspack/core@1.5.8(@swc/helpers@0.5.17))(typescript@5.9.3)
-      typescript:
-        specifier: ~5.9.3
-        version: 5.9.3
       vite:
         specifier: ^7.1.12
         version: 7.1.12(@types/node@26.1.1)(jiti@2.6.1)(lightningcss@1.32.0)(terser@5.43.1)(yaml@2.8.1)
@@ -437,6 +434,9 @@ importers:
       '@types/serviceworker':
         specifier: ^0.0.197
         version: 0.0.197
+      typescript:
+        specifier: ~5.9.3
+        version: 5.9.3
 
   packages/scramjet/packages/core:
     dependencies:
