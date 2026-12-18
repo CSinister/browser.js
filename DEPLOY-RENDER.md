@@ -18,6 +18,6 @@ No environment variables are required. Do not set `VITE_WISP_URL` or `VITE_ISOLA
 
 ## Important security note
 
-This deployment exposes a public Wisp relay. The relay is configured to deny private and loopback IPs, disallow direct-IP targets, permit only ports 80 and 443, disable UDP, and cap concurrent streams. Those protections reduce risk, but they do **not** make an anonymous public proxy private or abuse-proof. Do not use this setup for sensitive accounts or confidential traffic. A private/authenticated deployment would need an authentication layer in front of both the app and WebSocket endpoint before public use.
+The Wisp relay requires the same password-authenticated, HttpOnly session cookie as the browser app. It also denies private and loopback IPs, disallows direct-IP targets, permits only ports 80 and 443, disables UDP, and caps concurrent streams. Keep the password private and rotate it if exposed.
 
 The non-isolated browser mode is used to avoid needing wildcard subdomains. Some websites may behave differently because they do not receive a separate origin.
